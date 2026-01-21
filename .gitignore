@@ -1,0 +1,11 @@
+.DS_Store
+*_local
+local/
+.DS_Store
+*.swp
+*.log
+/sw/assets/lose.ogg
+/sw/assets/lose.png
+.iterm2_profile_check
+.auto_clear_go
+.ascii_welcome_last_displayed
